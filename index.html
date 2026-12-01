@@ -98,6 +98,18 @@ h1{font-size:27px;line-height:1.2;margin:0 0 4px}
 .overflow-toggle svg{width:18px;height:18px;flex:none}
 .overflow-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
 .overflow-tasks{display:flex;flex-direction:column;gap:10px}
+
+/* V1.9 — soft breathing highlight for the first pending task only. */
+@keyframes first-todo-pulse {
+  0%, 100% { background-color:#97480e; border-color:#e98432; }
+  50% { background-color:#c16318; border-color:#ffb56b; }
+}
+[data-status="todo"] > .tasks > .task:first-child:not(.dragging) {
+  animation:first-todo-pulse 3s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-status="todo"] > .tasks > .task:first-child:not(.dragging) { animation:none; }
+}
 </style>
 </head>
 <body>
