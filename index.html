@@ -70,6 +70,14 @@ h1{font-size:27px;line-height:1.2;margin:0 0 4px}
  .board.hide-done,.board:not(.hide-done){grid-template-columns:minmax(0,1fr)}.board:not(.hide-done) [data-status="done"]{grid-column:auto}.column{padding:12px}.column-name{font-size:21px}.task-body{font-size:19px}.actions{gap:3px}.icon{width:30px}.saved{font-size:10px}.toolbar-tools{gap:6px}.retention{flex-wrap:wrap}.footer{font-size:11px}
 }
 
+
+/* V1.4 — soft colored cards by column */
+[data-status="todo"] .task{background:rgba(201,127,54,.14);border-color:rgba(201,127,54,.34)}
+[data-status="todo"] .task:hover{border-color:rgba(225,155,88,.62)}
+[data-status="doing"] .task{background:rgba(83,154,106,.14);border-color:rgba(83,154,106,.34)}
+[data-status="doing"] .task:hover{border-color:rgba(122,195,146,.62)}
+[data-status="todo"] .task.completed,[data-status="doing"] .task.completed{background:var(--surface);border-color:var(--line)}
+
 </style>
 </head>
 <body>
