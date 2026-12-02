@@ -142,6 +142,17 @@ dialog{background:#15273c;border-color:#ad9255;color:#fff}.control{background:#0
 .toast{background:#15273c}.toast button{color:#f0d38b}
 @media(max-width:760px){.column,.list-group{background:rgba(7,17,31,.32)}}
 
+
+/* Ajuste visual — fundo ligeiramente fosco e colunas de trabalho mais nítidas */
+body::before{filter:saturate(.68) brightness(.81) contrast(.96)}
+.column[data-status="todo"],.list-group[data-status="todo"]{background:rgba(9,20,36,.48);border-color:#e7ad72a8}
+.column[data-status="doing"],.list-group[data-status="doing"]{background:rgba(9,20,36,.48);border-color:#83d5a4a8}
+[data-status="todo"] .column-name,[data-status="doing"] .column-name{color:#fff;text-shadow:0 1px 4px #000}
+[data-status="todo"] .add-form input,[data-status="doing"] .add-form input{background:rgba(7,17,31,.88);border-color:#adbed4a8}
+[data-status="todo"] .empty{background:#13243a9c;border-color:#e7ad727a;color:#fff}
+[data-status="doing"] .empty{background:#13243a9c;border-color:#83d5a47a;color:#fff}
+.column[data-status="todo"].drag-over,.column[data-status="doing"].drag-over,.list-group[data-status="todo"].drag-over,.list-group[data-status="doing"].drag-over{background:rgba(34,62,80,.72)}
+
 </style>
 </head>
 <body>
